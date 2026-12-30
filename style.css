@@ -15,3 +15,9 @@
 a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .note a{color:#82caff}
 @media(max-width:650px){.socials{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{padding:50px 16px}.social{padding:12px 9px}}
+
+/* Yansıtma projesi */
+.project+.project,.note+.project{margin-top:14px}
+.shots{display:grid;grid-template-columns:1fr 1fr .45fr;gap:10px;margin:14px 0 4px;align-items:start}
+.shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;display:block}
+@media(max-width:650px){.shots{grid-template-columns:1fr 1fr}.shots .phone{display:none}}
