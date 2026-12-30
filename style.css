@@ -21,3 +21,4 @@ a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .shots{display:grid;grid-template-columns:1fr 1fr .45fr;gap:10px;margin:14px 0 4px;align-items:start}
 .shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;display:block}
 @media(max-width:650px){.shots{grid-template-columns:1fr 1fr}.shots .phone{display:none}}
+.downloads{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}.downloads a{padding:10px 16px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#111e31,#0d1625);color:var(--text);text-decoration:none;font-size:14px;font-weight:600;transition:.2s}.downloads a:hover{border-color:var(--blue);transform:translateY(-2px)}
